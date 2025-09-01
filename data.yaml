@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 10
+names: ['Bersedekap', 'DudukDiAntaraDuaSujud', 'DudukTasyahudAkhir', 'DudukTasyahudAwal', 'Iktidal', 'Rukuk', 'SalamKanan', 'SalamKiri', 'Sujud', 'TakbiratulIhram']
+
+roboflow:
+  workspace: tes-jjleg
+  project: skripsi-3a3ri
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/tes-jjleg/skripsi-3a3ri/dataset/1
